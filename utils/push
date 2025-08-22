@@ -1,0 +1,11 @@
+#!/bin/bash
+
+set -e
+cd "$(dirname "$0")/.."
+
+rsync -avz --delete \
+--exclude "**/*/.git" \
+--exclude "**/*/__pycache__" \
+./src \
+./utils \
+go2:/home/ros2-jazzy/ws

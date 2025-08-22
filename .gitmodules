@@ -1,0 +1,3 @@
+[submodule "src/go2_cpp_driver/unitree_sdk2"]
+	path = src/go2_cpp_driver/unitree_sdk2
+	url = https://github.com/unitreerobotics/unitree_sdk2

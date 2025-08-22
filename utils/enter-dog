@@ -1,0 +1,13 @@
+#!/bin/bash
+
+if [[ $# -gt 0 ]]; then
+    prompt=$*
+else
+    prompt=zsh
+fi
+
+rcmd="cd ws && source utils/setup.zsh && $prompt"
+ecmd=$(printf '%q' "$rcmd")
+full_cmd="distrobox enter ros2-jazzy -nw -- /bin/zsh -ic $ecmd"
+
+ssh -t go2 "$full_cmd"

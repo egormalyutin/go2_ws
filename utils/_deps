@@ -1,0 +1,18 @@
+#!/bin/bash
+
+set -e
+
+cd "$(dirname "$0")/.."
+
+ros="ros-jazzy"
+
+sudo apt update -y
+sudo apt install -y \
+neovim htop \
+$ros-rmw-zenoh-cpp \
+$ros-pointcloud-to-laserscan \
+$ros-librealsense2* $ros-realsense2-* \
+$ros-image-transport-plugins \
+$ros-rtabmap-ros \
+$ros-depthimage-to-laserscan \
+$ros-navigation2 $ros-nav2-bringup $ros-nav2-smac-planner \
